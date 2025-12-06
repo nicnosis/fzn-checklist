@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Prep Checklist Generator",
+  "version": "1.0",
+  "description": "Generate prep checklists from Fusion Academy calendar",
+  "permissions": ["activeTab"],
+  "action": {
+    "default_title": "Generate Prep Checklist"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://matrix.fusionacademy.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
